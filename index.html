@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="A private medicine reminder for Android. No internet, no account: everything stays on your phone.">
+<meta name="description" content="A private medicine reminder for Android. No account, nothing sent: everything stays on your phone.">
 <title>Treatment Plan for Android</title>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#151515,#f1f1f1);--mut:light-dark(#5d5d5d,#a9a9a9);--soft:light-dark(#f6f6f6,#1a1a1a);--line:light-dark(#e2e2e2,#2c2c2c);--red:#4e7d66;--link:light-dark(#3f6b55,#8fbfa6)}
@@ -60,8 +60,8 @@ html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
 <main class="wrap">
 
 <div class="card">
-<p data-l="en">A medicine reminder that keeps to itself. Add the medicines of a treatment once and the phone reminds you of every dose, at the right time. <b>The app has no internet access.</b> No account, no server, no tracking: everything stays on your phone.</p>
-<p data-l="ro">Un memento pentru medicamente care nu spune nimănui nimic. Adaugi o dată medicamentele unui tratament, iar telefonul îți amintește de fiecare doză, la ora potrivită. <b>Aplicația nu are acces la internet.</b> Fără cont, fără server, fără statistici: totul rămâne pe telefonul tău.</p>
+<p data-l="en">A medicine reminder that keeps to itself. Add the medicines of a treatment once and the phone reminds you of every dose, at the right time. <b>Nothing leaves your phone.</b> The app uses the internet only to read the number of its latest version from this page. No account, no server, no tracking: everything stays on your phone.</p>
+<p data-l="ro">Un memento pentru medicamente care nu spune nimănui nimic. Adaugi o dată medicamentele unui tratament, iar telefonul îți amintește de fiecare doză, la ora potrivită. <b>Nimic nu pleacă din telefon.</b> Aplicația folosește internetul doar ca să citească de pe această pagină numărul ultimei versiuni. Fără cont, fără server, fără statistici: totul rămâne pe telefonul tău.</p>
 </div>
 
 <div class="card warn">
@@ -121,8 +121,8 @@ html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
 </ol>
 
 <h2 data-l="en">Updates</h2><h2 data-l="ro">Versiuni noi</h2>
-<p data-l="en">The app cannot check for updates by itself, because it has no internet access. In Settings, <b>Check for a new version</b> opens this page in your browser. Download the new file and install it over the old one: plans and history stay.</p>
-<p data-l="ro">Aplicația nu poate căuta singură versiuni noi, pentru că nu are acces la internet. În Setări, <b>Caută versiune nouă</b> deschide această pagină în browser. Descarci fișierul nou și îl instalezi peste cel vechi: schemele și istoricul rămân.</p>
+<p data-l="en">From version 1.3.2 the app tells you by itself: at most once a day it reads the number of the latest version from this page and shows <b>New version</b> on Today. <b>Download</b> opens this page; install the new file over the old one: plans and history stay. You can turn the check off in Settings, under <b>New versions</b>, and use <b>Check now</b> there. Version 1.3.1 or older: download the new version from this page once.</p>
+<p data-l="ro">De la versiunea 1.3.2, aplicația îți spune singură: cel mult o dată pe zi citește de pe această pagină numărul ultimei versiuni și îți arată <b>Versiune nouă</b> pe Azi. <b>Descarcă</b> deschide această pagină; instalezi fișierul nou peste cel vechi: schemele și istoricul rămân. Poți opri verificarea din Setări, la <b>Versiuni noi</b>, unde ai și <b>Verifică acum</b>. Dacă ai 1.3.1 sau mai veche, descarci o dată versiunea nouă de pe această pagină.</p>
 
 <h2 data-l="en">Quick guide</h2><h2 data-l="ro">Ghid scurt</h2>
 <div data-l="en"><div class="steps">
@@ -138,15 +138,15 @@ html[lang=ro] [data-l=ro],html[lang=en] [data-l=en]{display:revert}
 
 <h2 data-l="en">Privacy and security</h2><h2 data-l="ro">Confidențialitate și securitate</h2>
 <ul data-l="en">
-<li>The app does not ask for internet access, so it cannot send anything anywhere. No account, no ads, no statistics.</li>
+<li>The app sends nothing anywhere. Its only use of the internet is reading the number of the latest version from this page (no cookies, nothing about you; you can switch it off). A check in every build fails if the code could reach any other address. No account, no ads, no statistics.</li>
 <li>Your plans and history are stored only in the app on your phone. They are not in cloud backups. When you uninstall the app they are gone.</li>
-<li>Permissions: notifications and exact alarms (for reminders on time), starting after a phone restart (to set the reminders again) and vibration.</li>
+<li>Permissions: notifications and exact alarms (for reminders on time), starting after a phone restart (to set the reminders again), vibration and internet (only for the version number).</li>
 <li>Every APK is signed with the same key. Certificate SHA-256: <code>F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41</code>. The SHA-256 of each APK file is in its release notes.</li>
 </ul>
 <ul data-l="ro">
-<li>Aplicația nu cere acces la internet, deci nu poate trimite nimic nicăieri. Fără cont, fără reclame, fără statistici.</li>
+<li>Aplicația nu trimite nimic nicăieri. Singurul lucru pentru care folosește internetul este numărul ultimei versiuni, citit de pe această pagină (fără cookie-uri, nimic despre tine; îl poți opri). O verificare din fiecare build pică dacă în cod apare orice altă adresă. Fără cont, fără reclame, fără statistici.</li>
 <li>Schemele și istoricul stau doar în aplicație, pe telefonul tău. Nu intră în backup-urile din cloud. Dacă dezinstalezi aplicația, se șterg.</li>
-<li>Permisiuni: notificări și alarme exacte (pentru memento-uri la timp), pornire după restartul telefonului (ca să refacă memento-urile) și vibrații.</li>
+<li>Permisiuni: notificări și alarme exacte (pentru memento-uri la timp), pornire după restartul telefonului (ca să refacă memento-urile), vibrații și internet (doar pentru numărul versiunii).</li>
 <li>Fiecare APK e semnat cu aceeași cheie. SHA-256 al certificatului: <code>F6:C1:62:D2:D2:BB:D9:9B:F2:0D:E7:F1:28:6F:39:C8:A4:76:53:B2:F0:C1:9E:7E:FD:45:9B:E3:77:0C:AC:41</code>. SHA-256 al fiecărui fișier APK e în notele versiunii.</li>
 </ul>
 </main>
