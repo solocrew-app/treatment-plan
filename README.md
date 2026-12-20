@@ -1,6 +1,6 @@
 # Treatment Plan for Android
 
-A private medicine reminder. The app has no internet access, no account and no tracking: plans and history stay on the phone.
+A private medicine reminder. The app sends nothing (its only internet use is reading its own version number from this page), has no account and no tracking: plans and history stay on the phone.
 
 **Download and install:** https://solocrew-app.github.io/treatment-plan/
 
