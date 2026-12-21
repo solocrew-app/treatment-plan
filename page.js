@@ -1,3 +1,4 @@
+/* © 2026 dragosD55 (SoloCrew). All rights reserved. See LICENSE. */
 /* Language switch (remembered on this device) and the download link of the newest version from latest.json. */
 (() => {
   "use strict";
